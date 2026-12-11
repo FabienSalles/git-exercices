@@ -21,7 +21,6 @@ Un exercice = une branche. L'énoncé est le README.md de la branche.
 | `16-hooks` | Automatiser la qualité avec les hooks côté client | 60 min | intermédiaire | `git clone -b 16-hooks/main https://github.com/FabienSalles/git-exercices.git 16-hooks` |
 | `17-internals` | Fabriquer un commit à la main : sous le capot du moteur Git | 60 min | intermédiaire | `git clone -b 17-internals https://github.com/FabienSalles/git-exercices.git 17-internals` |
 | `18-secret-purge` | Une clé d'API est partie dans l'historique : constater, purger, prévenir | 60 min | avancé | `git clone -b 18-secret-purge https://github.com/FabienSalles/git-exercices.git 18-secret-purge` |
-| `19-patch` | Transférer des modifications par patch : publier sans l'historique interne | 20 min | intermédiaire | `git clone -b 19-patch https://github.com/FabienSalles/git-exercices.git 19-patch` |
 
 ## Les exercices de base
 
